@@ -41,8 +41,8 @@ No publique PostgreSQL. En desarrollo use `WEB_ORIGIN=http://localhost:5173`; en
 4. En Cloudflare Tunnel configure los servicios en ese mismo servidor:
 
 ```text
-api.nexo.grosis-it.com → http://localhost:3001
-nexo.grosis-it.com     → http://localhost:8080
+api.nexo.grosis-it.com → http://localhost:31871
+nexo.grosis-it.com     → http://localhost:31872
 ```
 
 PostgreSQL no queda expuesto públicamente. Para actualizar: `git pull` y repita el comando de `docker compose`.
