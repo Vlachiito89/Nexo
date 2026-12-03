@@ -1,0 +1,10 @@
+{
+  "name": "notification-hub",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@notification-hub/api",
+    "dev:web": "npm run dev --workspace=@notification-hub/web",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
